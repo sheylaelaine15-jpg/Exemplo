@@ -1,0 +1,22 @@
+﻿namespace Exemplo
+{
+    public partial class MainPage : ContentPage
+    {
+        int count = 0;
+        string nome;
+
+        public MainPage()
+        {
+            InitializeComponent();
+        }
+
+        private void OnCounterClicked(object? sender, EventArgs e)
+        {
+            nome = NomeEntry.Text;
+            Mensagem_Label.Text = "Oi " + nome;
+
+
+
+        }
+    }
+}
